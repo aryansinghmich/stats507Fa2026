@@ -4,7 +4,7 @@ This project looks at whether adding tissue images to gene expression improves c
 
 ## Setup
 
-With Python 3.11 installed, open a terminal in the extracted project folder and paste this block to set up the virtual environment and execute run_all.py.
+With Python 3.11 installed, paste this block into the terminal to set up the virtual environment and execute run_all.py.
 
 ```sh
 (
