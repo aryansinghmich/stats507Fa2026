@@ -1,0 +1,59 @@
+panel_version,signature,panel_symbol,canonical_symbol,confirmed_aliases,alias_source,matrix_symbols,status
+1,Smooth muscle,ACTA2,ACTA2,,,ACTA2,used
+1,Smooth muscle,MYH11,MYH11,,,MYH11,used
+1,Smooth muscle,MYL9,MYL9,,,MYL9,used
+1,Smooth muscle,MYLK,MYLK,,,MYLK,used
+1,Smooth muscle,TAGLN,TAGLN,,,TAGLN,used
+1,Endothelial,EMCN,EMCN,,,EMCN,used
+1,Endothelial,ENG,ENG,,,ENG,used
+1,Endothelial,PLVAP,PLVAP,,,PLVAP,used
+1,Endothelial,SELE,SELE,,,SELE,used
+1,Endothelial,SELP,SELP,,,SELP,used
+1,Luminal epithelial,KRT18,KRT18,,,KRT18,used
+1,Luminal epithelial,KRT19,KRT19,,,KRT19,used
+1,Luminal epithelial,KRT7,KRT7,,,KRT7,used
+1,Luminal epithelial,KRT8,KRT8,,,KRT8,used
+1,Stroma fibroblasts,COL1A1,COL1A1,,,COL1A1,used
+1,Stroma fibroblasts,COL1A2,COL1A2,,,COL1A2,used
+1,Stroma fibroblasts,COL3A1,COL3A1,,,COL3A1,used
+1,Stroma fibroblasts,COL6A1,COL6A1,,,COL6A1,used
+1,Stroma fibroblasts,COL6A2,COL6A2,,,COL6A2,used
+1,Stroma fibroblasts,COL6A3,COL6A3,,,COL6A3,used
+1,Stroma fibroblasts,ALDH1A1,ALDH1A1,,,ALDH1A1,used
+1,Endothelial subset,EDN1,EDN1,,,EDN1,used
+1,Endothelial subset,EFNB2,EFNB2,,,EFNB2,used
+1,Endothelial subset,ELTD1,ADGRL4,ELTD1,https://search.clinicalgenome.org/kb/genes/HGNC%3A20822/external-resources,ADGRL4,used
+1,Endothelial subset,ESAM,ESAM,,,ESAM,used
+1,Mesenchymal progenitor,APOE,APOE,,,APOE,used
+1,Mesenchymal progenitor,CFD,CFD,,,CFD,used
+1,Mesenchymal progenitor,STEAP4,STEAP4,,,STEAP4,used
+1,Mesenchymal progenitor,CCL2,CCL2,,,CCL2,used
+1,Mesenchymal progenitor,CEBPD,CEBPD,,,CEBPD,used
+1,Mesenchymal progenitor,COL4A1,COL4A1,,,COL4A1,used
+1,Mesenchymal progenitor,COL6A3,COL6A3,,,COL6A3,used
+1,Mesenchymal progenitor,SNAI2,SNAI2,,,SNAI2,used
+1,Mesenchymal progenitor,TGFB1,TGFB1,,,TGFB1,used
+1,Stroma fibroblast subset,COL14A1,COL14A1,,,COL14A1,used
+1,Stroma fibroblast subset,COL1A1,COL1A1,,,COL1A1,used
+1,Stroma fibroblast subset,COL1A2,COL1A2,,,COL1A2,used
+1,Stroma fibroblast subset,COL6A2,COL6A2,,,COL6A2,used
+1,Stroma fibroblast subset,ALDH1A1,ALDH1A1,,,ALDH1A1,used
+1,Basal/myoepithelial,KRT5,KRT5,,,KRT5,used
+1,Basal/myoepithelial,KRT14,KRT14,,,KRT14,used
+1,Basal/myoepithelial,KRT17,KRT17,,,KRT17,used
+1,Basal/myoepithelial,ACTA2,ACTA2,,,ACTA2,used
+1,Basal/myoepithelial,TAGLN,TAGLN,,,TAGLN,used
+1,Immune CTL,C2,C2,,,C2,used
+1,Immune CTL,CD3D,CD3D,,,CD3D,used
+1,Immune CTL,CD7,CD7,,,CD7,used
+1,Immune CTL,CD8A,CD8A,,,CD8A,used
+1,Immune CTL,CD69,CD69,,,CD69,used
+1,Immune CTL,IL1B,IL1B,,,IL1B,used
+1,Immune CTL,TNF,TNF,,,TNF,used
+1,Immune CTL,GZMK,GZMK,,,GZMK,used
+1,Other epithelial,EPCAM,EPCAM,,,EPCAM,used
+1,Other epithelial,KRT6B,KRT6B,,,KRT6B,used
+1,Other epithelial,KRT15,KRT15,,,KRT15,used
+1,Other epithelial,KRT16,KRT16,,,KRT16,used
+1,Other epithelial,KRT81,KRT81,,,KRT81,used
+1,Other epithelial,KRT23,KRT23,,,KRT23,used

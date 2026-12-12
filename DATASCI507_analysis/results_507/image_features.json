@@ -1,0 +1,42 @@
+{
+  "preprocessing": {
+    "schema_version": 1,
+    "model": "torchvision ResNet-18, fc replaced with Identity",
+    "weights_sha256": "1d92fca7bc19313523ad23dff7f89800791baa592f40366537a829bd436e5e14",
+    "image_sha256": "f71ec662fac77b2af6970141195a5d4b7e2985d793bd3e6da71ce384e30663db",
+    "ordered_hires_centers_sha256": "cac978fbdd8acffac756ed6be5e1cec96b394edeac5ba2b98c76fba0fac74785",
+    "crop_pixels": 64,
+    "center_rounding": "nearest integer, ties to even",
+    "crop_padding": "black RGB outside the hires image",
+    "resize_pixels": 224,
+    "interpolation": "Pillow bilinear",
+    "rgb_divisor": 255,
+    "rgb_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "rgb_sd": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "batch_size": 32,
+    "torch_threads": 4,
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "pillow": "12.0.0"
+  },
+  "spots": 4898,
+  "features_per_spot": 512,
+  "padded_spots": 0,
+  "cache_used": true,
+  "crop_and_inference_seconds": 0.0,
+  "pilot": {
+    "status": "unavailable",
+    "barcodes_checked": 0,
+    "absolute_tolerance": 2e-05,
+    "relative_tolerance": 1e-05
+  }
+}

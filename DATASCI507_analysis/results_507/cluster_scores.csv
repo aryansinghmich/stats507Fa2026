@@ -1,0 +1,1123 @@
+k,condition,replicate,signature,coherence,signature_status,signatures_in_mean
+8,expression,0,Smooth muscle,0.15695976530896816,ok,10
+8,expression,0,Endothelial,0.14285210706190032,ok,10
+8,expression,0,Luminal epithelial,0.4865166361727724,ok,10
+8,expression,0,Stroma fibroblasts,0.38215915170578574,ok,10
+8,expression,0,Endothelial subset,0.03393274631491561,ok,10
+8,expression,0,Mesenchymal progenitor,0.29381249514244,ok,10
+8,expression,0,Stroma fibroblast subset,0.3799961936220333,ok,10
+8,expression,0,Basal/myoepithelial,0.06250711824755484,ok,10
+8,expression,0,Immune CTL,0.2403471187683982,ok,10
+8,expression,0,Other epithelial,0.10109393414660572,ok,10
+8,expression,0,Mean across signatures,0.2280177266491374,ok,10
+8,image,0,Smooth muscle,0.034879701936886276,ok,10
+8,image,0,Endothelial,0.027142730814841864,ok,10
+8,image,0,Luminal epithelial,0.12327775848248812,ok,10
+8,image,0,Stroma fibroblasts,0.1099236198333543,ok,10
+8,image,0,Endothelial subset,0.007511087102675451,ok,10
+8,image,0,Mesenchymal progenitor,0.02014429832345832,ok,10
+8,image,0,Stroma fibroblast subset,0.0949415962166339,ok,10
+8,image,0,Basal/myoepithelial,0.023996718802100525,ok,10
+8,image,0,Immune CTL,0.032151621891665316,ok,10
+8,image,0,Other epithelial,0.05928535714165528,ok,10
+8,image,0,Mean across signatures,0.05332544905457594,ok,10
+8,combined,0,Smooth muscle,0.1433617645233637,ok,10
+8,combined,0,Endothelial,0.12934166559369942,ok,10
+8,combined,0,Luminal epithelial,0.3847499518059764,ok,10
+8,combined,0,Stroma fibroblasts,0.38028635300227953,ok,10
+8,combined,0,Endothelial subset,0.03653376787253848,ok,10
+8,combined,0,Mesenchymal progenitor,0.26607263560782957,ok,10
+8,combined,0,Stroma fibroblast subset,0.36418726441489324,ok,10
+8,combined,0,Basal/myoepithelial,0.0799685196065203,ok,10
+8,combined,0,Immune CTL,0.2181455017038938,ok,10
+8,combined,0,Other epithelial,0.0850282483838446,ok,10
+8,combined,0,Mean across signatures,0.20876756725148388,ok,10
+8,coordinates,0,Smooth muscle,0.05204222627500654,ok,10
+8,coordinates,0,Endothelial,0.04653051101687722,ok,10
+8,coordinates,0,Luminal epithelial,0.2387978056254042,ok,10
+8,coordinates,0,Stroma fibroblasts,0.17060478600002416,ok,10
+8,coordinates,0,Endothelial subset,0.016709017267330206,ok,10
+8,coordinates,0,Mesenchymal progenitor,0.04315887106646732,ok,10
+8,coordinates,0,Stroma fibroblast subset,0.09960521469590733,ok,10
+8,coordinates,0,Basal/myoepithelial,0.056130841190119685,ok,10
+8,coordinates,0,Immune CTL,0.02519814151100419,ok,10
+8,coordinates,0,Other epithelial,0.04858222300192527,ok,10
+8,coordinates,0,Mean across signatures,0.0797359637650066,ok,10
+8,shuffled,1,Smooth muscle,0.12753121326069028,ok,10
+8,shuffled,1,Endothelial,0.11727647904622396,ok,10
+8,shuffled,1,Luminal epithelial,0.34510734016232114,ok,10
+8,shuffled,1,Stroma fibroblasts,0.31519511002023737,ok,10
+8,shuffled,1,Endothelial subset,0.030343239573296432,ok,10
+8,shuffled,1,Mesenchymal progenitor,0.25071154727959377,ok,10
+8,shuffled,1,Stroma fibroblast subset,0.31295705590015555,ok,10
+8,shuffled,1,Basal/myoepithelial,0.04976201354849319,ok,10
+8,shuffled,1,Immune CTL,0.20920748380263288,ok,10
+8,shuffled,1,Other epithelial,0.06833537214010055,ok,10
+8,shuffled,1,Mean across signatures,0.1826426854733745,ok,10
+8,shuffled,2,Smooth muscle,0.12883510988791436,ok,10
+8,shuffled,2,Endothelial,0.11613752101956432,ok,10
+8,shuffled,2,Luminal epithelial,0.34928367226483703,ok,10
+8,shuffled,2,Stroma fibroblasts,0.31197809443876323,ok,10
+8,shuffled,2,Endothelial subset,0.03183756657351933,ok,10
+8,shuffled,2,Mesenchymal progenitor,0.24729286913273862,ok,10
+8,shuffled,2,Stroma fibroblast subset,0.3175027210137201,ok,10
+8,shuffled,2,Basal/myoepithelial,0.048498628956182954,ok,10
+8,shuffled,2,Immune CTL,0.20396527192002745,ok,10
+8,shuffled,2,Other epithelial,0.06221237581460981,ok,10
+8,shuffled,2,Mean across signatures,0.18175438310218772,ok,10
+8,shuffled,3,Smooth muscle,0.13544740651511145,ok,10
+8,shuffled,3,Endothelial,0.12329762573912173,ok,10
+8,shuffled,3,Luminal epithelial,0.3450740937664428,ok,10
+8,shuffled,3,Stroma fibroblasts,0.32122675193300176,ok,10
+8,shuffled,3,Endothelial subset,0.03792314742744496,ok,10
+8,shuffled,3,Mesenchymal progenitor,0.26258476705143996,ok,10
+8,shuffled,3,Stroma fibroblast subset,0.3208854556760591,ok,10
+8,shuffled,3,Basal/myoepithelial,0.05550009650194654,ok,10
+8,shuffled,3,Immune CTL,0.20888037823083117,ok,10
+8,shuffled,3,Other epithelial,0.060919833541382196,ok,10
+8,shuffled,3,Mean across signatures,0.18717395563827818,ok,10
+8,shuffled,4,Smooth muscle,0.12444639385586087,ok,10
+8,shuffled,4,Endothelial,0.11635934010944327,ok,10
+8,shuffled,4,Luminal epithelial,0.3447061240957162,ok,10
+8,shuffled,4,Stroma fibroblasts,0.312207878838876,ok,10
+8,shuffled,4,Endothelial subset,0.03289768811143068,ok,10
+8,shuffled,4,Mesenchymal progenitor,0.2618332001766316,ok,10
+8,shuffled,4,Stroma fibroblast subset,0.3162735115623304,ok,10
+8,shuffled,4,Basal/myoepithelial,0.05081142533307137,ok,10
+8,shuffled,4,Immune CTL,0.22463420629201514,ok,10
+8,shuffled,4,Other epithelial,0.06048518278764581,ok,10
+8,shuffled,4,Mean across signatures,0.18446549511630214,ok,10
+8,shuffled,5,Smooth muscle,0.12704226835056265,ok,10
+8,shuffled,5,Endothelial,0.1164859751792442,ok,10
+8,shuffled,5,Luminal epithelial,0.36106563662286617,ok,10
+8,shuffled,5,Stroma fibroblasts,0.323548378667174,ok,10
+8,shuffled,5,Endothelial subset,0.03125272102159693,ok,10
+8,shuffled,5,Mesenchymal progenitor,0.2580247132791209,ok,10
+8,shuffled,5,Stroma fibroblast subset,0.31628526913268595,ok,10
+8,shuffled,5,Basal/myoepithelial,0.04710686660775221,ok,10
+8,shuffled,5,Immune CTL,0.22415511734155902,ok,10
+8,shuffled,5,Other epithelial,0.061699084070919286,ok,10
+8,shuffled,5,Mean across signatures,0.18666660302734814,ok,10
+8,shuffled,6,Smooth muscle,0.12399584136795572,ok,10
+8,shuffled,6,Endothelial,0.12584196392852043,ok,10
+8,shuffled,6,Luminal epithelial,0.3452071758879298,ok,10
+8,shuffled,6,Stroma fibroblasts,0.30508547679623776,ok,10
+8,shuffled,6,Endothelial subset,0.03524875827150864,ok,10
+8,shuffled,6,Mesenchymal progenitor,0.24759426218540304,ok,10
+8,shuffled,6,Stroma fibroblast subset,0.3143850398295055,ok,10
+8,shuffled,6,Basal/myoepithelial,0.04399363841929882,ok,10
+8,shuffled,6,Immune CTL,0.21398452941060808,ok,10
+8,shuffled,6,Other epithelial,0.06888759524325816,ok,10
+8,shuffled,6,Mean across signatures,0.1824224281340226,ok,10
+8,shuffled,7,Smooth muscle,0.1267605612039605,ok,10
+8,shuffled,7,Endothelial,0.11845255877029615,ok,10
+8,shuffled,7,Luminal epithelial,0.3500476821345466,ok,10
+8,shuffled,7,Stroma fibroblasts,0.31504826929395024,ok,10
+8,shuffled,7,Endothelial subset,0.02580947067668693,ok,10
+8,shuffled,7,Mesenchymal progenitor,0.24803542017407287,ok,10
+8,shuffled,7,Stroma fibroblast subset,0.3140943989022229,ok,10
+8,shuffled,7,Basal/myoepithelial,0.0511706150326825,ok,10
+8,shuffled,7,Immune CTL,0.22058368115610583,ok,10
+8,shuffled,7,Other epithelial,0.05724029696829147,ok,10
+8,shuffled,7,Mean across signatures,0.1827242954312816,ok,10
+8,shuffled,8,Smooth muscle,0.13588419303251054,ok,10
+8,shuffled,8,Endothelial,0.12762843630679,ok,10
+8,shuffled,8,Luminal epithelial,0.35149395469843325,ok,10
+8,shuffled,8,Stroma fibroblasts,0.3139927218207168,ok,10
+8,shuffled,8,Endothelial subset,0.033938769814208625,ok,10
+8,shuffled,8,Mesenchymal progenitor,0.25356028816093834,ok,10
+8,shuffled,8,Stroma fibroblast subset,0.32546577885076944,ok,10
+8,shuffled,8,Basal/myoepithelial,0.05162516909344639,ok,10
+8,shuffled,8,Immune CTL,0.20136050512668646,ok,10
+8,shuffled,8,Other epithelial,0.06233000705433056,ok,10
+8,shuffled,8,Mean across signatures,0.18572798239588306,ok,10
+8,shuffled,9,Smooth muscle,0.13075475647632206,ok,10
+8,shuffled,9,Endothelial,0.12242629373668446,ok,10
+8,shuffled,9,Luminal epithelial,0.344520776322617,ok,10
+8,shuffled,9,Stroma fibroblasts,0.3001498475765969,ok,10
+8,shuffled,9,Endothelial subset,0.03490388433618408,ok,10
+8,shuffled,9,Mesenchymal progenitor,0.25494334818785314,ok,10
+8,shuffled,9,Stroma fibroblast subset,0.30307314542403907,ok,10
+8,shuffled,9,Basal/myoepithelial,0.04840361522349479,ok,10
+8,shuffled,9,Immune CTL,0.2128701732219156,ok,10
+8,shuffled,9,Other epithelial,0.0569470673305813,ok,10
+8,shuffled,9,Mean across signatures,0.18089929078362882,ok,10
+8,shuffled,10,Smooth muscle,0.12658506241369027,ok,10
+8,shuffled,10,Endothelial,0.12311196119226497,ok,10
+8,shuffled,10,Luminal epithelial,0.4100749737854341,ok,10
+8,shuffled,10,Stroma fibroblasts,0.3162892292786683,ok,10
+8,shuffled,10,Endothelial subset,0.02619744043793215,ok,10
+8,shuffled,10,Mesenchymal progenitor,0.23657347223449265,ok,10
+8,shuffled,10,Stroma fibroblast subset,0.3168911317328179,ok,10
+8,shuffled,10,Basal/myoepithelial,0.04094421399853154,ok,10
+8,shuffled,10,Immune CTL,0.19718742091082186,ok,10
+8,shuffled,10,Other epithelial,0.06001675114990168,ok,10
+8,shuffled,10,Mean across signatures,0.18538716571345554,ok,10
+8,shuffled,11,Smooth muscle,0.12632589865276755,ok,10
+8,shuffled,11,Endothelial,0.1284826288510751,ok,10
+8,shuffled,11,Luminal epithelial,0.35298556075598697,ok,10
+8,shuffled,11,Stroma fibroblasts,0.31569607994908555,ok,10
+8,shuffled,11,Endothelial subset,0.032212360838646314,ok,10
+8,shuffled,11,Mesenchymal progenitor,0.24571386732653555,ok,10
+8,shuffled,11,Stroma fibroblast subset,0.3109759987885917,ok,10
+8,shuffled,11,Basal/myoepithelial,0.04412149583459657,ok,10
+8,shuffled,11,Immune CTL,0.21590628846473814,ok,10
+8,shuffled,11,Other epithelial,0.06856289030112916,ok,10
+8,shuffled,11,Mean across signatures,0.18409830697631527,ok,10
+8,shuffled,12,Smooth muscle,0.12761452994600497,ok,10
+8,shuffled,12,Endothelial,0.11804270065333888,ok,10
+8,shuffled,12,Luminal epithelial,0.41084370898814937,ok,10
+8,shuffled,12,Stroma fibroblasts,0.3026909577640312,ok,10
+8,shuffled,12,Endothelial subset,0.026347011169040035,ok,10
+8,shuffled,12,Mesenchymal progenitor,0.23476393104664994,ok,10
+8,shuffled,12,Stroma fibroblast subset,0.3080564291440363,ok,10
+8,shuffled,12,Basal/myoepithelial,0.04550555325156569,ok,10
+8,shuffled,12,Immune CTL,0.2025433273445073,ok,10
+8,shuffled,12,Other epithelial,0.062203013338780644,ok,10
+8,shuffled,12,Mean across signatures,0.18386111626461044,ok,10
+8,shuffled,13,Smooth muscle,0.12705739863844667,ok,10
+8,shuffled,13,Endothelial,0.11693778025254298,ok,10
+8,shuffled,13,Luminal epithelial,0.42202837823867567,ok,10
+8,shuffled,13,Stroma fibroblasts,0.30749627773648536,ok,10
+8,shuffled,13,Endothelial subset,0.03117751709206984,ok,10
+8,shuffled,13,Mesenchymal progenitor,0.24885346086793625,ok,10
+8,shuffled,13,Stroma fibroblast subset,0.30692386888714596,ok,10
+8,shuffled,13,Basal/myoepithelial,0.04019422747010615,ok,10
+8,shuffled,13,Immune CTL,0.20143684157856745,ok,10
+8,shuffled,13,Other epithelial,0.06530763106839488,ok,10
+8,shuffled,13,Mean across signatures,0.18674133818303712,ok,10
+8,shuffled,14,Smooth muscle,0.14071602127116,ok,10
+8,shuffled,14,Endothelial,0.1334070426914966,ok,10
+8,shuffled,14,Luminal epithelial,0.3504472711404356,ok,10
+8,shuffled,14,Stroma fibroblasts,0.31889833190451267,ok,10
+8,shuffled,14,Endothelial subset,0.04039334184279442,ok,10
+8,shuffled,14,Mesenchymal progenitor,0.25721754644761663,ok,10
+8,shuffled,14,Stroma fibroblast subset,0.32701069446799347,ok,10
+8,shuffled,14,Basal/myoepithelial,0.05841278994790944,ok,10
+8,shuffled,14,Immune CTL,0.20560372149598927,ok,10
+8,shuffled,14,Other epithelial,0.06510313331530893,ok,10
+8,shuffled,14,Mean across signatures,0.1897209894525217,ok,10
+8,shuffled,15,Smooth muscle,0.12570280608354023,ok,10
+8,shuffled,15,Endothelial,0.10698035304983089,ok,10
+8,shuffled,15,Luminal epithelial,0.3509522738593086,ok,10
+8,shuffled,15,Stroma fibroblasts,0.315402540705472,ok,10
+8,shuffled,15,Endothelial subset,0.03126361290352919,ok,10
+8,shuffled,15,Mesenchymal progenitor,0.25122887082908496,ok,10
+8,shuffled,15,Stroma fibroblast subset,0.3093041692145275,ok,10
+8,shuffled,15,Basal/myoepithelial,0.04520450626281025,ok,10
+8,shuffled,15,Immune CTL,0.20593441108442,ok,10
+8,shuffled,15,Other epithelial,0.06151472562619009,ok,10
+8,shuffled,15,Mean across signatures,0.18034882696187138,ok,10
+8,shuffled,16,Smooth muscle,0.12324221657574796,ok,10
+8,shuffled,16,Endothelial,0.12331773044795025,ok,10
+8,shuffled,16,Luminal epithelial,0.3362257574762224,ok,10
+8,shuffled,16,Stroma fibroblasts,0.3075686408542253,ok,10
+8,shuffled,16,Endothelial subset,0.028841769680664986,ok,10
+8,shuffled,16,Mesenchymal progenitor,0.24857791621357384,ok,10
+8,shuffled,16,Stroma fibroblast subset,0.3088460062318348,ok,10
+8,shuffled,16,Basal/myoepithelial,0.04869145923331908,ok,10
+8,shuffled,16,Immune CTL,0.20447881826659164,ok,10
+8,shuffled,16,Other epithelial,0.06148126323429692,ok,10
+8,shuffled,16,Mean across signatures,0.17912715782144273,ok,10
+8,shuffled,17,Smooth muscle,0.1340782556070833,ok,10
+8,shuffled,17,Endothelial,0.13022835523180332,ok,10
+8,shuffled,17,Luminal epithelial,0.36311382042267926,ok,10
+8,shuffled,17,Stroma fibroblasts,0.3148494732738639,ok,10
+8,shuffled,17,Endothelial subset,0.03346931547488485,ok,10
+8,shuffled,17,Mesenchymal progenitor,0.25044318117972575,ok,10
+8,shuffled,17,Stroma fibroblast subset,0.3146570456377811,ok,10
+8,shuffled,17,Basal/myoepithelial,0.04423218647394167,ok,10
+8,shuffled,17,Immune CTL,0.2137206401643411,ok,10
+8,shuffled,17,Other epithelial,0.065165240810796,ok,10
+8,shuffled,17,Mean across signatures,0.18639575142769002,ok,10
+8,shuffled,18,Smooth muscle,0.12713326234390043,ok,10
+8,shuffled,18,Endothelial,0.1317013015986499,ok,10
+8,shuffled,18,Luminal epithelial,0.407459569474914,ok,10
+8,shuffled,18,Stroma fibroblasts,0.2964145851756781,ok,10
+8,shuffled,18,Endothelial subset,0.028372405955669144,ok,10
+8,shuffled,18,Mesenchymal progenitor,0.2465393998632267,ok,10
+8,shuffled,18,Stroma fibroblast subset,0.3038575300075945,ok,10
+8,shuffled,18,Basal/myoepithelial,0.047152683107880566,ok,10
+8,shuffled,18,Immune CTL,0.21069652195608923,ok,10
+8,shuffled,18,Other epithelial,0.06868330278279755,ok,10
+8,shuffled,18,Mean across signatures,0.18680105622664003,ok,10
+8,shuffled,19,Smooth muscle,0.12547585057393063,ok,10
+8,shuffled,19,Endothelial,0.13126204860045632,ok,10
+8,shuffled,19,Luminal epithelial,0.42491135079892883,ok,10
+8,shuffled,19,Stroma fibroblasts,0.3007140333251005,ok,10
+8,shuffled,19,Endothelial subset,0.026182607927808466,ok,10
+8,shuffled,19,Mesenchymal progenitor,0.23968599319292494,ok,10
+8,shuffled,19,Stroma fibroblast subset,0.3023422990515656,ok,10
+8,shuffled,19,Basal/myoepithelial,0.05425750733743495,ok,10
+8,shuffled,19,Immune CTL,0.2130595732829621,ok,10
+8,shuffled,19,Other epithelial,0.06116271788147887,ok,10
+8,shuffled,19,Mean across signatures,0.1879053981972591,ok,10
+8,shuffled,20,Smooth muscle,0.12259768789850722,ok,10
+8,shuffled,20,Endothelial,0.11873017413221543,ok,10
+8,shuffled,20,Luminal epithelial,0.41540172995701174,ok,10
+8,shuffled,20,Stroma fibroblasts,0.3085663646991784,ok,10
+8,shuffled,20,Endothelial subset,0.028973733612328134,ok,10
+8,shuffled,20,Mesenchymal progenitor,0.23697367689755588,ok,10
+8,shuffled,20,Stroma fibroblast subset,0.30741768774279743,ok,10
+8,shuffled,20,Basal/myoepithelial,0.04531181610805024,ok,10
+8,shuffled,20,Immune CTL,0.2093134241347575,ok,10
+8,shuffled,20,Other epithelial,0.06597973428197357,ok,10
+8,shuffled,20,Mean across signatures,0.18592660294643754,ok,10
+8,shuffled,21,Smooth muscle,0.11650025406877151,ok,10
+8,shuffled,21,Endothelial,0.12112914550536491,ok,10
+8,shuffled,21,Luminal epithelial,0.35818699386689357,ok,10
+8,shuffled,21,Stroma fibroblasts,0.3032694801723925,ok,10
+8,shuffled,21,Endothelial subset,0.03279493205805872,ok,10
+8,shuffled,21,Mesenchymal progenitor,0.25147030354865185,ok,10
+8,shuffled,21,Stroma fibroblast subset,0.3061657024052642,ok,10
+8,shuffled,21,Basal/myoepithelial,0.04608163072368343,ok,10
+8,shuffled,21,Immune CTL,0.21267124529255343,ok,10
+8,shuffled,21,Other epithelial,0.06883743358444805,ok,10
+8,shuffled,21,Mean across signatures,0.1817107121226082,ok,10
+8,shuffled,22,Smooth muscle,0.12217213396303384,ok,10
+8,shuffled,22,Endothelial,0.11731280424850721,ok,10
+8,shuffled,22,Luminal epithelial,0.31112184503580287,ok,10
+8,shuffled,22,Stroma fibroblasts,0.26713932812800045,ok,10
+8,shuffled,22,Endothelial subset,0.026130202681094117,ok,10
+8,shuffled,22,Mesenchymal progenitor,0.19464744871710615,ok,10
+8,shuffled,22,Stroma fibroblast subset,0.279439101336984,ok,10
+8,shuffled,22,Basal/myoepithelial,0.05027469241413307,ok,10
+8,shuffled,22,Immune CTL,0.15319156442276372,ok,10
+8,shuffled,22,Other epithelial,0.06111892571675559,ok,10
+8,shuffled,22,Mean across signatures,0.15825480466641811,ok,10
+8,shuffled,23,Smooth muscle,0.13004846479185983,ok,10
+8,shuffled,23,Endothelial,0.12484547695260595,ok,10
+8,shuffled,23,Luminal epithelial,0.35610128065282254,ok,10
+8,shuffled,23,Stroma fibroblasts,0.3080353564727597,ok,10
+8,shuffled,23,Endothelial subset,0.0282741134635609,ok,10
+8,shuffled,23,Mesenchymal progenitor,0.2546258452629975,ok,10
+8,shuffled,23,Stroma fibroblast subset,0.30898880451505295,ok,10
+8,shuffled,23,Basal/myoepithelial,0.051054230471951345,ok,10
+8,shuffled,23,Immune CTL,0.21871727720990397,ok,10
+8,shuffled,23,Other epithelial,0.06431290324484862,ok,10
+8,shuffled,23,Mean across signatures,0.18450037530383634,ok,10
+8,shuffled,24,Smooth muscle,0.13393409177182092,ok,10
+8,shuffled,24,Endothelial,0.1339975680475629,ok,10
+8,shuffled,24,Luminal epithelial,0.40285175621362856,ok,10
+8,shuffled,24,Stroma fibroblasts,0.32032914832776416,ok,10
+8,shuffled,24,Endothelial subset,0.028164347246446786,ok,10
+8,shuffled,24,Mesenchymal progenitor,0.24789478939650822,ok,10
+8,shuffled,24,Stroma fibroblast subset,0.32534634644465477,ok,10
+8,shuffled,24,Basal/myoepithelial,0.04916373791743667,ok,10
+8,shuffled,24,Immune CTL,0.1984018307725096,ok,10
+8,shuffled,24,Other epithelial,0.06324487791320443,ok,10
+8,shuffled,24,Mean across signatures,0.19033284940515371,ok,10
+8,shuffled,25,Smooth muscle,0.12697890865090067,ok,10
+8,shuffled,25,Endothelial,0.11534130529043174,ok,10
+8,shuffled,25,Luminal epithelial,0.3417161285882926,ok,10
+8,shuffled,25,Stroma fibroblasts,0.31575040839276036,ok,10
+8,shuffled,25,Endothelial subset,0.034168454371924395,ok,10
+8,shuffled,25,Mesenchymal progenitor,0.25391647306117315,ok,10
+8,shuffled,25,Stroma fibroblast subset,0.3163276904132015,ok,10
+8,shuffled,25,Basal/myoepithelial,0.050397798337693755,ok,10
+8,shuffled,25,Immune CTL,0.20301443005233855,ok,10
+8,shuffled,25,Other epithelial,0.06277606182190809,ok,10
+8,shuffled,25,Mean across signatures,0.1820387658980625,ok,10
+8,shuffled,26,Smooth muscle,0.12180177625973576,ok,10
+8,shuffled,26,Endothelial,0.11843982014120025,ok,10
+8,shuffled,26,Luminal epithelial,0.3518031117349969,ok,10
+8,shuffled,26,Stroma fibroblasts,0.2822487947134419,ok,10
+8,shuffled,26,Endothelial subset,0.02756478594322964,ok,10
+8,shuffled,26,Mesenchymal progenitor,0.21683558267856418,ok,10
+8,shuffled,26,Stroma fibroblast subset,0.2912084099562834,ok,10
+8,shuffled,26,Basal/myoepithelial,0.04504535848126778,ok,10
+8,shuffled,26,Immune CTL,0.17633985253668505,ok,10
+8,shuffled,26,Other epithelial,0.06108356176832164,ok,10
+8,shuffled,26,Mean across signatures,0.16923710542137266,ok,10
+8,shuffled,27,Smooth muscle,0.12953332093153536,ok,10
+8,shuffled,27,Endothelial,0.11816908532761361,ok,10
+8,shuffled,27,Luminal epithelial,0.32548275010737415,ok,10
+8,shuffled,27,Stroma fibroblasts,0.2746117415289976,ok,10
+8,shuffled,27,Endothelial subset,0.02314053973710506,ok,10
+8,shuffled,27,Mesenchymal progenitor,0.20491064054856012,ok,10
+8,shuffled,27,Stroma fibroblast subset,0.2874572981381347,ok,10
+8,shuffled,27,Basal/myoepithelial,0.0432688505915334,ok,10
+8,shuffled,27,Immune CTL,0.1707055135680402,ok,10
+8,shuffled,27,Other epithelial,0.06597185387628612,ok,10
+8,shuffled,27,Mean across signatures,0.16432515943551804,ok,10
+8,shuffled,28,Smooth muscle,0.12659402857656166,ok,10
+8,shuffled,28,Endothelial,0.1173110911446903,ok,10
+8,shuffled,28,Luminal epithelial,0.3394114877470268,ok,10
+8,shuffled,28,Stroma fibroblasts,0.3132982266016425,ok,10
+8,shuffled,28,Endothelial subset,0.02580336568580266,ok,10
+8,shuffled,28,Mesenchymal progenitor,0.2533118143043388,ok,10
+8,shuffled,28,Stroma fibroblast subset,0.30949312006979,ok,10
+8,shuffled,28,Basal/myoepithelial,0.05229941947225558,ok,10
+8,shuffled,28,Immune CTL,0.21219212158336376,ok,10
+8,shuffled,28,Other epithelial,0.06106195087049948,ok,10
+8,shuffled,28,Mean across signatures,0.18107766260559716,ok,10
+8,shuffled,29,Smooth muscle,0.12241378534026837,ok,10
+8,shuffled,29,Endothelial,0.12146202215330681,ok,10
+8,shuffled,29,Luminal epithelial,0.33505835272325657,ok,10
+8,shuffled,29,Stroma fibroblasts,0.2635503654740786,ok,10
+8,shuffled,29,Endothelial subset,0.022793877722472433,ok,10
+8,shuffled,29,Mesenchymal progenitor,0.2043718009919112,ok,10
+8,shuffled,29,Stroma fibroblast subset,0.2760765422556367,ok,10
+8,shuffled,29,Basal/myoepithelial,0.050379455768451264,ok,10
+8,shuffled,29,Immune CTL,0.16034879281324388,ok,10
+8,shuffled,29,Other epithelial,0.05383953715766432,ok,10
+8,shuffled,29,Mean across signatures,0.161029453240029,ok,10
+8,shuffled,30,Smooth muscle,0.11919893634665757,ok,10
+8,shuffled,30,Endothelial,0.11267734755249048,ok,10
+8,shuffled,30,Luminal epithelial,0.316320487376598,ok,10
+8,shuffled,30,Stroma fibroblasts,0.26437600505371206,ok,10
+8,shuffled,30,Endothelial subset,0.02231786477839781,ok,10
+8,shuffled,30,Mesenchymal progenitor,0.20356470847684172,ok,10
+8,shuffled,30,Stroma fibroblast subset,0.27118156685020933,ok,10
+8,shuffled,30,Basal/myoepithelial,0.05312446678019045,ok,10
+8,shuffled,30,Immune CTL,0.16004378820230436,ok,10
+8,shuffled,30,Other epithelial,0.05338228943865375,ok,10
+8,shuffled,30,Mean across signatures,0.15761874608560553,ok,10
+6,expression,0,Smooth muscle,0.15458822288356056,ok,10
+6,expression,0,Endothelial,0.1425497977485236,ok,10
+6,expression,0,Luminal epithelial,0.41081471748407716,ok,10
+6,expression,0,Stroma fibroblasts,0.3980945355897012,ok,10
+6,expression,0,Endothelial subset,0.03448332291105394,ok,10
+6,expression,0,Mesenchymal progenitor,0.2903061650701798,ok,10
+6,expression,0,Stroma fibroblast subset,0.3949585214791539,ok,10
+6,expression,0,Basal/myoepithelial,0.05875763188719507,ok,10
+6,expression,0,Immune CTL,0.24312920763466517,ok,10
+6,expression,0,Other epithelial,0.07906816261943894,ok,10
+6,expression,0,Mean across signatures,0.22067502853075496,ok,10
+6,image,0,Smooth muscle,0.02968688089334548,ok,10
+6,image,0,Endothelial,0.032975135794339194,ok,10
+6,image,0,Luminal epithelial,0.12604478720694212,ok,10
+6,image,0,Stroma fibroblasts,0.10337389958175636,ok,10
+6,image,0,Endothelial subset,0.008779540235541505,ok,10
+6,image,0,Mesenchymal progenitor,0.018858539228663873,ok,10
+6,image,0,Stroma fibroblast subset,0.08709586486790477,ok,10
+6,image,0,Basal/myoepithelial,0.020875304099067127,ok,10
+6,image,0,Immune CTL,0.04290978155415692,ok,10
+6,image,0,Other epithelial,0.04259130382981102,ok,10
+6,image,0,Mean across signatures,0.05131910372915284,ok,10
+6,combined,0,Smooth muscle,0.13261957453986029,ok,10
+6,combined,0,Endothelial,0.12228576195702168,ok,10
+6,combined,0,Luminal epithelial,0.36192849930060866,ok,10
+6,combined,0,Stroma fibroblasts,0.3277813809851645,ok,10
+6,combined,0,Endothelial subset,0.03087440265704411,ok,10
+6,combined,0,Mesenchymal progenitor,0.2543673810795083,ok,10
+6,combined,0,Stroma fibroblast subset,0.31714935838163305,ok,10
+6,combined,0,Basal/myoepithelial,0.07642550594946773,ok,10
+6,combined,0,Immune CTL,0.20470210797521327,ok,10
+6,combined,0,Other epithelial,0.07877827649378832,ok,10
+6,combined,0,Mean across signatures,0.190691224931931,ok,10
+6,coordinates,0,Smooth muscle,0.0577905021108579,ok,10
+6,coordinates,0,Endothelial,0.05251929282722778,ok,10
+6,coordinates,0,Luminal epithelial,0.22855737816376898,ok,10
+6,coordinates,0,Stroma fibroblasts,0.11669210424170351,ok,10
+6,coordinates,0,Endothelial subset,0.016110455113388822,ok,10
+6,coordinates,0,Mesenchymal progenitor,0.023871104498114804,ok,10
+6,coordinates,0,Stroma fibroblast subset,0.06705931808445831,ok,10
+6,coordinates,0,Basal/myoepithelial,0.09432536798315083,ok,10
+6,coordinates,0,Immune CTL,0.03234588347999057,ok,10
+6,coordinates,0,Other epithelial,0.04866241738044519,ok,10
+6,coordinates,0,Mean across signatures,0.07379338238831067,ok,10
+6,shuffled,1,Smooth muscle,0.1200889812072733,ok,10
+6,shuffled,1,Endothelial,0.11081570645813676,ok,10
+6,shuffled,1,Luminal epithelial,0.30951169846647353,ok,10
+6,shuffled,1,Stroma fibroblasts,0.27191759527764736,ok,10
+6,shuffled,1,Endothelial subset,0.02632475135896173,ok,10
+6,shuffled,1,Mesenchymal progenitor,0.19937723340191726,ok,10
+6,shuffled,1,Stroma fibroblast subset,0.2774020641829392,ok,10
+6,shuffled,1,Basal/myoepithelial,0.041673377093642494,ok,10
+6,shuffled,1,Immune CTL,0.1686378429500407,ok,10
+6,shuffled,1,Other epithelial,0.06373808460791741,ok,10
+6,shuffled,1,Mean across signatures,0.15894873350049496,ok,10
+6,shuffled,2,Smooth muscle,0.11917009641903709,ok,10
+6,shuffled,2,Endothelial,0.1004227257321455,ok,10
+6,shuffled,2,Luminal epithelial,0.3005725508255931,ok,10
+6,shuffled,2,Stroma fibroblasts,0.27278656505756027,ok,10
+6,shuffled,2,Endothelial subset,0.024181895733533243,ok,10
+6,shuffled,2,Mesenchymal progenitor,0.19032019717751336,ok,10
+6,shuffled,2,Stroma fibroblast subset,0.28494738179291634,ok,10
+6,shuffled,2,Basal/myoepithelial,0.046285985197782153,ok,10
+6,shuffled,2,Immune CTL,0.16467680874838797,ok,10
+6,shuffled,2,Other epithelial,0.05399207968850961,ok,10
+6,shuffled,2,Mean across signatures,0.15573562863729787,ok,10
+6,shuffled,3,Smooth muscle,0.1382628894030865,ok,10
+6,shuffled,3,Endothelial,0.11534863001701101,ok,10
+6,shuffled,3,Luminal epithelial,0.31145673128157314,ok,10
+6,shuffled,3,Stroma fibroblasts,0.2910627970431209,ok,10
+6,shuffled,3,Endothelial subset,0.03188907521369644,ok,10
+6,shuffled,3,Mesenchymal progenitor,0.21779305941365412,ok,10
+6,shuffled,3,Stroma fibroblast subset,0.2960877965292731,ok,10
+6,shuffled,3,Basal/myoepithelial,0.04947692420847938,ok,10
+6,shuffled,3,Immune CTL,0.1861836012794631,ok,10
+6,shuffled,3,Other epithelial,0.05632286662144259,ok,10
+6,shuffled,3,Mean across signatures,0.16938843710108004,ok,10
+6,shuffled,4,Smooth muscle,0.11845084698687214,ok,10
+6,shuffled,4,Endothelial,0.10512945572855281,ok,10
+6,shuffled,4,Luminal epithelial,0.29580177060887647,ok,10
+6,shuffled,4,Stroma fibroblasts,0.27605165177574553,ok,10
+6,shuffled,4,Endothelial subset,0.02680357057460714,ok,10
+6,shuffled,4,Mesenchymal progenitor,0.21698344131030167,ok,10
+6,shuffled,4,Stroma fibroblast subset,0.2861967985021491,ok,10
+6,shuffled,4,Basal/myoepithelial,0.04513817185214408,ok,10
+6,shuffled,4,Immune CTL,0.17179875435695946,ok,10
+6,shuffled,4,Other epithelial,0.05497151577371995,ok,10
+6,shuffled,4,Mean across signatures,0.15973259774699283,ok,10
+6,shuffled,5,Smooth muscle,0.11977620530187982,ok,10
+6,shuffled,5,Endothelial,0.1067044350836146,ok,10
+6,shuffled,5,Luminal epithelial,0.3022191075530374,ok,10
+6,shuffled,5,Stroma fibroblasts,0.2771382544004176,ok,10
+6,shuffled,5,Endothelial subset,0.025189760174412656,ok,10
+6,shuffled,5,Mesenchymal progenitor,0.20384219423385286,ok,10
+6,shuffled,5,Stroma fibroblast subset,0.27659153560827654,ok,10
+6,shuffled,5,Basal/myoepithelial,0.041160148908878536,ok,10
+6,shuffled,5,Immune CTL,0.1746562803773819,ok,10
+6,shuffled,5,Other epithelial,0.054721965197587874,ok,10
+6,shuffled,5,Mean across signatures,0.15819998868393398,ok,10
+6,shuffled,6,Smooth muscle,0.11700915308250337,ok,10
+6,shuffled,6,Endothelial,0.11243285254183,ok,10
+6,shuffled,6,Luminal epithelial,0.3107868689191543,ok,10
+6,shuffled,6,Stroma fibroblasts,0.2779549064933865,ok,10
+6,shuffled,6,Endothelial subset,0.02913845829387718,ok,10
+6,shuffled,6,Mesenchymal progenitor,0.20685744326677213,ok,10
+6,shuffled,6,Stroma fibroblast subset,0.28918778719665084,ok,10
+6,shuffled,6,Basal/myoepithelial,0.03722597398569516,ok,10
+6,shuffled,6,Immune CTL,0.18076640618132778,ok,10
+6,shuffled,6,Other epithelial,0.06355488741968462,ok,10
+6,shuffled,6,Mean across signatures,0.1624914737380882,ok,10
+6,shuffled,7,Smooth muscle,0.12690118524521565,ok,10
+6,shuffled,7,Endothelial,0.10703868525416071,ok,10
+6,shuffled,7,Luminal epithelial,0.30918079791138187,ok,10
+6,shuffled,7,Stroma fibroblasts,0.2792929940273837,ok,10
+6,shuffled,7,Endothelial subset,0.022946745062178753,ok,10
+6,shuffled,7,Mesenchymal progenitor,0.20926495728260552,ok,10
+6,shuffled,7,Stroma fibroblast subset,0.2839508584499616,ok,10
+6,shuffled,7,Basal/myoepithelial,0.04784933669499225,ok,10
+6,shuffled,7,Immune CTL,0.18302933738929117,ok,10
+6,shuffled,7,Other epithelial,0.05712247673801074,ok,10
+6,shuffled,7,Mean across signatures,0.1626577374055182,ok,10
+6,shuffled,8,Smooth muscle,0.11527932292367626,ok,10
+6,shuffled,8,Endothelial,0.09797685755716146,ok,10
+6,shuffled,8,Luminal epithelial,0.2993054238966867,ok,10
+6,shuffled,8,Stroma fibroblasts,0.272844492281082,ok,10
+6,shuffled,8,Endothelial subset,0.022930964211563043,ok,10
+6,shuffled,8,Mesenchymal progenitor,0.20322236557626772,ok,10
+6,shuffled,8,Stroma fibroblast subset,0.2829505883679585,ok,10
+6,shuffled,8,Basal/myoepithelial,0.042962542035695495,ok,10
+6,shuffled,8,Immune CTL,0.16219733803630232,ok,10
+6,shuffled,8,Other epithelial,0.059804319794174554,ok,10
+6,shuffled,8,Mean across signatures,0.1559474214680568,ok,10
+6,shuffled,9,Smooth muscle,0.11614685589523233,ok,10
+6,shuffled,9,Endothelial,0.10788256180305511,ok,10
+6,shuffled,9,Luminal epithelial,0.29503634069948925,ok,10
+6,shuffled,9,Stroma fibroblasts,0.2632257202177778,ok,10
+6,shuffled,9,Endothelial subset,0.024864009894961847,ok,10
+6,shuffled,9,Mesenchymal progenitor,0.20086013798547786,ok,10
+6,shuffled,9,Stroma fibroblast subset,0.2710900840197108,ok,10
+6,shuffled,9,Basal/myoepithelial,0.04007478212662319,ok,10
+6,shuffled,9,Immune CTL,0.17023822564183566,ok,10
+6,shuffled,9,Other epithelial,0.05357057840491375,ok,10
+6,shuffled,9,Mean across signatures,0.15429892966890776,ok,10
+6,shuffled,10,Smooth muscle,0.11627984556341253,ok,10
+6,shuffled,10,Endothelial,0.10722468191882728,ok,10
+6,shuffled,10,Luminal epithelial,0.31137172635349863,ok,10
+6,shuffled,10,Stroma fibroblasts,0.26745733209983114,ok,10
+6,shuffled,10,Endothelial subset,0.025531239495967695,ok,10
+6,shuffled,10,Mesenchymal progenitor,0.2062625586354625,ok,10
+6,shuffled,10,Stroma fibroblast subset,0.278198334764973,ok,10
+6,shuffled,10,Basal/myoepithelial,0.037939807335733766,ok,10
+6,shuffled,10,Immune CTL,0.164618526267997,ok,10
+6,shuffled,10,Other epithelial,0.059104478425502704,ok,10
+6,shuffled,10,Mean across signatures,0.15739885308612064,ok,10
+6,shuffled,11,Smooth muscle,0.11616959998023224,ok,10
+6,shuffled,11,Endothelial,0.11358682156205857,ok,10
+6,shuffled,11,Luminal epithelial,0.30994749198166593,ok,10
+6,shuffled,11,Stroma fibroblasts,0.2727070578520231,ok,10
+6,shuffled,11,Endothelial subset,0.02665042367106163,ok,10
+6,shuffled,11,Mesenchymal progenitor,0.20092825255724112,ok,10
+6,shuffled,11,Stroma fibroblast subset,0.2759096416815512,ok,10
+6,shuffled,11,Basal/myoepithelial,0.0395240357599016,ok,10
+6,shuffled,11,Immune CTL,0.17196406317462054,ok,10
+6,shuffled,11,Other epithelial,0.05800809654204797,ok,10
+6,shuffled,11,Mean across signatures,0.15853954847624038,ok,10
+6,shuffled,12,Smooth muscle,0.1142946652179333,ok,10
+6,shuffled,12,Endothelial,0.10407882401592594,ok,10
+6,shuffled,12,Luminal epithelial,0.2994314310360071,ok,10
+6,shuffled,12,Stroma fibroblasts,0.2717416309808921,ok,10
+6,shuffled,12,Endothelial subset,0.02680232152913964,ok,10
+6,shuffled,12,Mesenchymal progenitor,0.21149724755283827,ok,10
+6,shuffled,12,Stroma fibroblast subset,0.2809281963961725,ok,10
+6,shuffled,12,Basal/myoepithelial,0.043555891455811624,ok,10
+6,shuffled,12,Immune CTL,0.18310372432572775,ok,10
+6,shuffled,12,Other epithelial,0.0563309145189691,ok,10
+6,shuffled,12,Mean across signatures,0.1591764847029417,ok,10
+6,shuffled,13,Smooth muscle,0.11624238357196104,ok,10
+6,shuffled,13,Endothelial,0.1077300531103299,ok,10
+6,shuffled,13,Luminal epithelial,0.304446030114908,ok,10
+6,shuffled,13,Stroma fibroblasts,0.27423360044218636,ok,10
+6,shuffled,13,Endothelial subset,0.03068667188894747,ok,10
+6,shuffled,13,Mesenchymal progenitor,0.20994336046869433,ok,10
+6,shuffled,13,Stroma fibroblast subset,0.27795338584490514,ok,10
+6,shuffled,13,Basal/myoepithelial,0.03615626068562805,ok,10
+6,shuffled,13,Immune CTL,0.17206162155115057,ok,10
+6,shuffled,13,Other epithelial,0.05572383902879863,ok,10
+6,shuffled,13,Mean across signatures,0.15851772067075096,ok,10
+6,shuffled,14,Smooth muscle,0.11803651237871471,ok,10
+6,shuffled,14,Endothelial,0.10567217715834887,ok,10
+6,shuffled,14,Luminal epithelial,0.3052288612676176,ok,10
+6,shuffled,14,Stroma fibroblasts,0.2774064348433265,ok,10
+6,shuffled,14,Endothelial subset,0.02229726556766687,ok,10
+6,shuffled,14,Mesenchymal progenitor,0.20750626266641925,ok,10
+6,shuffled,14,Stroma fibroblast subset,0.28476805506796843,ok,10
+6,shuffled,14,Basal/myoepithelial,0.03714958608987118,ok,10
+6,shuffled,14,Immune CTL,0.16849830267138133,ok,10
+6,shuffled,14,Other epithelial,0.06376937997965249,ok,10
+6,shuffled,14,Mean across signatures,0.15903328376909673,ok,10
+6,shuffled,15,Smooth muscle,0.12552836771993292,ok,10
+6,shuffled,15,Endothelial,0.10158296206785933,ok,10
+6,shuffled,15,Luminal epithelial,0.31077849762588905,ok,10
+6,shuffled,15,Stroma fibroblasts,0.28364763451288655,ok,10
+6,shuffled,15,Endothelial subset,0.03312631405887345,ok,10
+6,shuffled,15,Mesenchymal progenitor,0.20453664486118706,ok,10
+6,shuffled,15,Stroma fibroblast subset,0.28331969450883143,ok,10
+6,shuffled,15,Basal/myoepithelial,0.039186615006072234,ok,10
+6,shuffled,15,Immune CTL,0.18226550267698083,ok,10
+6,shuffled,15,Other epithelial,0.06219854331149888,ok,10
+6,shuffled,15,Mean across signatures,0.16261707763500116,ok,10
+6,shuffled,16,Smooth muscle,0.11562800367859827,ok,10
+6,shuffled,16,Endothelial,0.11069942019652002,ok,10
+6,shuffled,16,Luminal epithelial,0.28737612269868795,ok,10
+6,shuffled,16,Stroma fibroblasts,0.2549667449982014,ok,10
+6,shuffled,16,Endothelial subset,0.02317257251572613,ok,10
+6,shuffled,16,Mesenchymal progenitor,0.18270619501500662,ok,10
+6,shuffled,16,Stroma fibroblast subset,0.265201374063154,ok,10
+6,shuffled,16,Basal/myoepithelial,0.04277022059468616,ok,10
+6,shuffled,16,Immune CTL,0.14932662838006028,ok,10
+6,shuffled,16,Other epithelial,0.05878187962891612,ok,10
+6,shuffled,16,Mean across signatures,0.14906291617695572,ok,10
+6,shuffled,17,Smooth muscle,0.12408406893846813,ok,10
+6,shuffled,17,Endothelial,0.1079663581455994,ok,10
+6,shuffled,17,Luminal epithelial,0.31017728929409305,ok,10
+6,shuffled,17,Stroma fibroblasts,0.2765577184928336,ok,10
+6,shuffled,17,Endothelial subset,0.023697761500600878,ok,10
+6,shuffled,17,Mesenchymal progenitor,0.1961197125399724,ok,10
+6,shuffled,17,Stroma fibroblast subset,0.2759198806029701,ok,10
+6,shuffled,17,Basal/myoepithelial,0.04188443743371417,ok,10
+6,shuffled,17,Immune CTL,0.15780333098604882,ok,10
+6,shuffled,17,Other epithelial,0.06020504581209607,ok,10
+6,shuffled,17,Mean across signatures,0.15744156037463966,ok,10
+6,shuffled,18,Smooth muscle,0.11328178048567905,ok,10
+6,shuffled,18,Endothelial,0.10546299246632407,ok,10
+6,shuffled,18,Luminal epithelial,0.29837172075366325,ok,10
+6,shuffled,18,Stroma fibroblasts,0.25411694231578497,ok,10
+6,shuffled,18,Endothelial subset,0.01959786944879227,ok,10
+6,shuffled,18,Mesenchymal progenitor,0.1951995738054494,ok,10
+6,shuffled,18,Stroma fibroblast subset,0.25893640607787194,ok,10
+6,shuffled,18,Basal/myoepithelial,0.037825822119501584,ok,10
+6,shuffled,18,Immune CTL,0.16247736722577855,ok,10
+6,shuffled,18,Other epithelial,0.05723472472556734,ok,10
+6,shuffled,18,Mean across signatures,0.15025051994244124,ok,10
+6,shuffled,19,Smooth muscle,0.11490108273528021,ok,10
+6,shuffled,19,Endothelial,0.11017955624534059,ok,10
+6,shuffled,19,Luminal epithelial,0.3138000137603435,ok,10
+6,shuffled,19,Stroma fibroblasts,0.265420165159839,ok,10
+6,shuffled,19,Endothelial subset,0.02277045406076994,ok,10
+6,shuffled,19,Mesenchymal progenitor,0.20233168939831514,ok,10
+6,shuffled,19,Stroma fibroblast subset,0.27210197445660955,ok,10
+6,shuffled,19,Basal/myoepithelial,0.04663774061929382,ok,10
+6,shuffled,19,Immune CTL,0.17748381054667506,ok,10
+6,shuffled,19,Other epithelial,0.05782238662488304,ok,10
+6,shuffled,19,Mean across signatures,0.158344887360735,ok,10
+6,shuffled,20,Smooth muscle,0.11667155582597877,ok,10
+6,shuffled,20,Endothelial,0.10777530909114141,ok,10
+6,shuffled,20,Luminal epithelial,0.30424776398041553,ok,10
+6,shuffled,20,Stroma fibroblasts,0.2838887381449896,ok,10
+6,shuffled,20,Endothelial subset,0.028820861521425933,ok,10
+6,shuffled,20,Mesenchymal progenitor,0.2086970003088634,ok,10
+6,shuffled,20,Stroma fibroblast subset,0.28652323620182585,ok,10
+6,shuffled,20,Basal/myoepithelial,0.04360456080798203,ok,10
+6,shuffled,20,Immune CTL,0.18442106547321369,ok,10
+6,shuffled,20,Other epithelial,0.05996423501959858,ok,10
+6,shuffled,20,Mean across signatures,0.16246143263754348,ok,10
+6,shuffled,21,Smooth muscle,0.11481707582761647,ok,10
+6,shuffled,21,Endothelial,0.10576767558527223,ok,10
+6,shuffled,21,Luminal epithelial,0.31015279788203964,ok,10
+6,shuffled,21,Stroma fibroblasts,0.2732618790209651,ok,10
+6,shuffled,21,Endothelial subset,0.024750474107865572,ok,10
+6,shuffled,21,Mesenchymal progenitor,0.2048298678213737,ok,10
+6,shuffled,21,Stroma fibroblast subset,0.28027305929533763,ok,10
+6,shuffled,21,Basal/myoepithelial,0.04017465925918695,ok,10
+6,shuffled,21,Immune CTL,0.1722682559777332,ok,10
+6,shuffled,21,Other epithelial,0.061774836774396547,ok,10
+6,shuffled,21,Mean across signatures,0.15880705815517873,ok,10
+6,shuffled,22,Smooth muscle,0.1167547944767422,ok,10
+6,shuffled,22,Endothelial,0.1044360105723543,ok,10
+6,shuffled,22,Luminal epithelial,0.2961583476349109,ok,10
+6,shuffled,22,Stroma fibroblasts,0.26809912153294135,ok,10
+6,shuffled,22,Endothelial subset,0.020632242989521377,ok,10
+6,shuffled,22,Mesenchymal progenitor,0.19024636713511733,ok,10
+6,shuffled,22,Stroma fibroblast subset,0.2690203610856414,ok,10
+6,shuffled,22,Basal/myoepithelial,0.04040800669334854,ok,10
+6,shuffled,22,Immune CTL,0.16298081689858135,ok,10
+6,shuffled,22,Other epithelial,0.062181781277840464,ok,10
+6,shuffled,22,Mean across signatures,0.15309178502969992,ok,10
+6,shuffled,23,Smooth muscle,0.12391149936892298,ok,10
+6,shuffled,23,Endothelial,0.10872586526819861,ok,10
+6,shuffled,23,Luminal epithelial,0.31667574829916234,ok,10
+6,shuffled,23,Stroma fibroblasts,0.2814376110665663,ok,10
+6,shuffled,23,Endothelial subset,0.024066338805526777,ok,10
+6,shuffled,23,Mesenchymal progenitor,0.2157803149366001,ok,10
+6,shuffled,23,Stroma fibroblast subset,0.2887343722188278,ok,10
+6,shuffled,23,Basal/myoepithelial,0.0447683088029005,ok,10
+6,shuffled,23,Immune CTL,0.18571538170298862,ok,10
+6,shuffled,23,Other epithelial,0.055258027177666036,ok,10
+6,shuffled,23,Mean across signatures,0.164507346764736,ok,10
+6,shuffled,24,Smooth muscle,0.11672093212651735,ok,10
+6,shuffled,24,Endothelial,0.11332626720983019,ok,10
+6,shuffled,24,Luminal epithelial,0.30371323730986177,ok,10
+6,shuffled,24,Stroma fibroblasts,0.2746362310731033,ok,10
+6,shuffled,24,Endothelial subset,0.023508742331978083,ok,10
+6,shuffled,24,Mesenchymal progenitor,0.20716333899067685,ok,10
+6,shuffled,24,Stroma fibroblast subset,0.2797645061419898,ok,10
+6,shuffled,24,Basal/myoepithelial,0.0454891452508559,ok,10
+6,shuffled,24,Immune CTL,0.16856123915730925,ok,10
+6,shuffled,24,Other epithelial,0.05800170419482564,ok,10
+6,shuffled,24,Mean across signatures,0.15908853437869483,ok,10
+6,shuffled,25,Smooth muscle,0.11603274889490478,ok,10
+6,shuffled,25,Endothelial,0.09467766637364616,ok,10
+6,shuffled,25,Luminal epithelial,0.30442710952137264,ok,10
+6,shuffled,25,Stroma fibroblasts,0.2787811767767038,ok,10
+6,shuffled,25,Endothelial subset,0.024516023820632338,ok,10
+6,shuffled,25,Mesenchymal progenitor,0.20831236302497946,ok,10
+6,shuffled,25,Stroma fibroblast subset,0.2861141718770305,ok,10
+6,shuffled,25,Basal/myoepithelial,0.04367666497809586,ok,10
+6,shuffled,25,Immune CTL,0.1648159826376967,ok,10
+6,shuffled,25,Other epithelial,0.0568374677390181,ok,10
+6,shuffled,25,Mean across signatures,0.15781913756440802,ok,10
+6,shuffled,26,Smooth muscle,0.12179424224950208,ok,10
+6,shuffled,26,Endothelial,0.11317918932350157,ok,10
+6,shuffled,26,Luminal epithelial,0.3115865999785752,ok,10
+6,shuffled,26,Stroma fibroblasts,0.26975823803537513,ok,10
+6,shuffled,26,Endothelial subset,0.02615541892928752,ok,10
+6,shuffled,26,Mesenchymal progenitor,0.20553696407086797,ok,10
+6,shuffled,26,Stroma fibroblast subset,0.27584676450963486,ok,10
+6,shuffled,26,Basal/myoepithelial,0.04231865707101945,ok,10
+6,shuffled,26,Immune CTL,0.17305729749798082,ok,10
+6,shuffled,26,Other epithelial,0.05834544152819332,ok,10
+6,shuffled,26,Mean across signatures,0.15975788131939378,ok,10
+6,shuffled,27,Smooth muscle,0.1242338376358969,ok,10
+6,shuffled,27,Endothelial,0.0980378101804088,ok,10
+6,shuffled,27,Luminal epithelial,0.31131151531307333,ok,10
+6,shuffled,27,Stroma fibroblasts,0.2765279046848981,ok,10
+6,shuffled,27,Endothelial subset,0.023284469450779777,ok,10
+6,shuffled,27,Mesenchymal progenitor,0.20294210043805794,ok,10
+6,shuffled,27,Stroma fibroblast subset,0.278295183255742,ok,10
+6,shuffled,27,Basal/myoepithelial,0.041063576248784095,ok,10
+6,shuffled,27,Immune CTL,0.171449917984141,ok,10
+6,shuffled,27,Other epithelial,0.061174578042398786,ok,10
+6,shuffled,27,Mean across signatures,0.15883208932341808,ok,10
+6,shuffled,28,Smooth muscle,0.11863847542407613,ok,10
+6,shuffled,28,Endothelial,0.10210324758192446,ok,10
+6,shuffled,28,Luminal epithelial,0.30103310938634176,ok,10
+6,shuffled,28,Stroma fibroblasts,0.27853793608911226,ok,10
+6,shuffled,28,Endothelial subset,0.02070145406051538,ok,10
+6,shuffled,28,Mesenchymal progenitor,0.20989075740004715,ok,10
+6,shuffled,28,Stroma fibroblast subset,0.2793541969672866,ok,10
+6,shuffled,28,Basal/myoepithelial,0.044418325913608614,ok,10
+6,shuffled,28,Immune CTL,0.17563377701291094,ok,10
+6,shuffled,28,Other epithelial,0.057370459981751276,ok,10
+6,shuffled,28,Mean across signatures,0.15876817398175744,ok,10
+6,shuffled,29,Smooth muscle,0.12140495417457242,ok,10
+6,shuffled,29,Endothelial,0.10652533388457941,ok,10
+6,shuffled,29,Luminal epithelial,0.30488779702712787,ok,10
+6,shuffled,29,Stroma fibroblasts,0.27618685807411625,ok,10
+6,shuffled,29,Endothelial subset,0.023773297189072062,ok,10
+6,shuffled,29,Mesenchymal progenitor,0.2082090457020006,ok,10
+6,shuffled,29,Stroma fibroblast subset,0.27988889453871857,ok,10
+6,shuffled,29,Basal/myoepithelial,0.045000919276323326,ok,10
+6,shuffled,29,Immune CTL,0.18078032213729966,ok,10
+6,shuffled,29,Other epithelial,0.04793355042390479,ok,10
+6,shuffled,29,Mean across signatures,0.1594590972427715,ok,10
+6,shuffled,30,Smooth muscle,0.1185051424512118,ok,10
+6,shuffled,30,Endothelial,0.09902607106231909,ok,10
+6,shuffled,30,Luminal epithelial,0.31186109156361974,ok,10
+6,shuffled,30,Stroma fibroblasts,0.2673308371524077,ok,10
+6,shuffled,30,Endothelial subset,0.02424456555404142,ok,10
+6,shuffled,30,Mesenchymal progenitor,0.2037736707711021,ok,10
+6,shuffled,30,Stroma fibroblast subset,0.272304334072516,ok,10
+6,shuffled,30,Basal/myoepithelial,0.041525270368441,ok,10
+6,shuffled,30,Immune CTL,0.1784837883778666,ok,10
+6,shuffled,30,Other epithelial,0.054528053416167954,ok,10
+6,shuffled,30,Mean across signatures,0.15715828247896932,ok,10
+10,expression,0,Smooth muscle,0.18293476930187202,ok,10
+10,expression,0,Endothelial,0.15312068751931251,ok,10
+10,expression,0,Luminal epithelial,0.5388605767752396,ok,10
+10,expression,0,Stroma fibroblasts,0.4482726111199882,ok,10
+10,expression,0,Endothelial subset,0.03748953301741664,ok,10
+10,expression,0,Mesenchymal progenitor,0.31768799079557863,ok,10
+10,expression,0,Stroma fibroblast subset,0.4315447264490907,ok,10
+10,expression,0,Basal/myoepithelial,0.07827775599247622,ok,10
+10,expression,0,Immune CTL,0.24217060828219883,ok,10
+10,expression,0,Other epithelial,0.09004112973833678,ok,10
+10,expression,0,Mean across signatures,0.25204003889915094,ok,10
+10,image,0,Smooth muscle,0.05130943207456362,ok,10
+10,image,0,Endothelial,0.04598604468939271,ok,10
+10,image,0,Luminal epithelial,0.14103200300730534,ok,10
+10,image,0,Stroma fibroblasts,0.13072045871867943,ok,10
+10,image,0,Endothelial subset,0.006797049984507142,ok,10
+10,image,0,Mesenchymal progenitor,0.04241240851440886,ok,10
+10,image,0,Stroma fibroblast subset,0.12300095978943704,ok,10
+10,image,0,Basal/myoepithelial,0.025775064509588885,ok,10
+10,image,0,Immune CTL,0.050304263101142666,ok,10
+10,image,0,Other epithelial,0.058572692026164996,ok,10
+10,image,0,Mean across signatures,0.06759103764151907,ok,10
+10,combined,0,Smooth muscle,0.14003885783169767,ok,10
+10,combined,0,Endothelial,0.1334478478410983,ok,10
+10,combined,0,Luminal epithelial,0.44876147102072483,ok,10
+10,combined,0,Stroma fibroblasts,0.3730372462626961,ok,10
+10,combined,0,Endothelial subset,0.03401246746120257,ok,10
+10,combined,0,Mesenchymal progenitor,0.267280485774785,ok,10
+10,combined,0,Stroma fibroblast subset,0.35872983316931595,ok,10
+10,combined,0,Basal/myoepithelial,0.06558878983017047,ok,10
+10,combined,0,Immune CTL,0.2144175804610985,ok,10
+10,combined,0,Other epithelial,0.10291233281106804,ok,10
+10,combined,0,Mean across signatures,0.21382269124638573,ok,10
+10,coordinates,0,Smooth muscle,0.05160308434606964,ok,10
+10,coordinates,0,Endothelial,0.06274958237450434,ok,10
+10,coordinates,0,Luminal epithelial,0.2694506797819788,ok,10
+10,coordinates,0,Stroma fibroblasts,0.16377879680639873,ok,10
+10,coordinates,0,Endothelial subset,0.01804998936452873,ok,10
+10,coordinates,0,Mesenchymal progenitor,0.0662633840359812,ok,10
+10,coordinates,0,Stroma fibroblast subset,0.0950133458108009,ok,10
+10,coordinates,0,Basal/myoepithelial,0.07661734493232564,ok,10
+10,coordinates,0,Immune CTL,0.050169669806452766,ok,10
+10,coordinates,0,Other epithelial,0.0471541521937926,ok,10
+10,coordinates,0,Mean across signatures,0.09008500294528334,ok,10
+10,shuffled,1,Smooth muscle,0.14134650485965572,ok,10
+10,shuffled,1,Endothelial,0.12490636371903208,ok,10
+10,shuffled,1,Luminal epithelial,0.36963942217946943,ok,10
+10,shuffled,1,Stroma fibroblasts,0.319675694618495,ok,10
+10,shuffled,1,Endothelial subset,0.03144132704421321,ok,10
+10,shuffled,1,Mesenchymal progenitor,0.2570086963509345,ok,10
+10,shuffled,1,Stroma fibroblast subset,0.32046651033644347,ok,10
+10,shuffled,1,Basal/myoepithelial,0.05621378799652743,ok,10
+10,shuffled,1,Immune CTL,0.21718716162008278,ok,10
+10,shuffled,1,Other epithelial,0.06827224997141446,ok,10
+10,shuffled,1,Mean across signatures,0.1906157718696268,ok,10
+10,shuffled,2,Smooth muscle,0.12860360664086512,ok,10
+10,shuffled,2,Endothelial,0.12418622204734464,ok,10
+10,shuffled,2,Luminal epithelial,0.35689859096677645,ok,10
+10,shuffled,2,Stroma fibroblasts,0.30259958796477604,ok,10
+10,shuffled,2,Endothelial subset,0.03016114860573671,ok,10
+10,shuffled,2,Mesenchymal progenitor,0.24252591693012016,ok,10
+10,shuffled,2,Stroma fibroblast subset,0.3144176241600386,ok,10
+10,shuffled,2,Basal/myoepithelial,0.049008569920284906,ok,10
+10,shuffled,2,Immune CTL,0.2073711509482481,ok,10
+10,shuffled,2,Other epithelial,0.061546709162208724,ok,10
+10,shuffled,2,Mean across signatures,0.18173191273463996,ok,10
+10,shuffled,3,Smooth muscle,0.13359287646821116,ok,10
+10,shuffled,3,Endothelial,0.1287972125523531,ok,10
+10,shuffled,3,Luminal epithelial,0.348967056798119,ok,10
+10,shuffled,3,Stroma fibroblasts,0.3172124348159876,ok,10
+10,shuffled,3,Endothelial subset,0.03963184947906717,ok,10
+10,shuffled,3,Mesenchymal progenitor,0.2525842919315603,ok,10
+10,shuffled,3,Stroma fibroblast subset,0.32085605708868803,ok,10
+10,shuffled,3,Basal/myoepithelial,0.05869503652999253,ok,10
+10,shuffled,3,Immune CTL,0.19992848278287678,ok,10
+10,shuffled,3,Other epithelial,0.059787512146831756,ok,10
+10,shuffled,3,Mean across signatures,0.18600528105936873,ok,10
+10,shuffled,4,Smooth muscle,0.1268644198662391,ok,10
+10,shuffled,4,Endothelial,0.1277743102497002,ok,10
+10,shuffled,4,Luminal epithelial,0.3467159981320973,ok,10
+10,shuffled,4,Stroma fibroblasts,0.312715564687037,ok,10
+10,shuffled,4,Endothelial subset,0.033590065373073186,ok,10
+10,shuffled,4,Mesenchymal progenitor,0.2564034035212278,ok,10
+10,shuffled,4,Stroma fibroblast subset,0.3227148061727214,ok,10
+10,shuffled,4,Basal/myoepithelial,0.050365938449779435,ok,10
+10,shuffled,4,Immune CTL,0.21848164677712656,ok,10
+10,shuffled,4,Other epithelial,0.06457453892561837,ok,10
+10,shuffled,4,Mean across signatures,0.18602006921546202,ok,10
+10,shuffled,5,Smooth muscle,0.13424457291733038,ok,10
+10,shuffled,5,Endothelial,0.1270987849504529,ok,10
+10,shuffled,5,Luminal epithelial,0.36992203467973006,ok,10
+10,shuffled,5,Stroma fibroblasts,0.3201715969477539,ok,10
+10,shuffled,5,Endothelial subset,0.033556310643893306,ok,10
+10,shuffled,5,Mesenchymal progenitor,0.2569198440521623,ok,10
+10,shuffled,5,Stroma fibroblast subset,0.3200937441546563,ok,10
+10,shuffled,5,Basal/myoepithelial,0.04800379855152104,ok,10
+10,shuffled,5,Immune CTL,0.22090960424451234,ok,10
+10,shuffled,5,Other epithelial,0.06357622428480658,ok,10
+10,shuffled,5,Mean across signatures,0.18944965154268192,ok,10
+10,shuffled,6,Smooth muscle,0.1251927136047596,ok,10
+10,shuffled,6,Endothelial,0.12681007510533526,ok,10
+10,shuffled,6,Luminal epithelial,0.35748191713820787,ok,10
+10,shuffled,6,Stroma fibroblasts,0.31099550223428984,ok,10
+10,shuffled,6,Endothelial subset,0.03191640132175211,ok,10
+10,shuffled,6,Mesenchymal progenitor,0.2500053961583598,ok,10
+10,shuffled,6,Stroma fibroblast subset,0.31810123887805775,ok,10
+10,shuffled,6,Basal/myoepithelial,0.048759002525720074,ok,10
+10,shuffled,6,Immune CTL,0.2115798728010132,ok,10
+10,shuffled,6,Other epithelial,0.06910649278449021,ok,10
+10,shuffled,6,Mean across signatures,0.18499486125519857,ok,10
+10,shuffled,7,Smooth muscle,0.13358843533552234,ok,10
+10,shuffled,7,Endothelial,0.12168586380060786,ok,10
+10,shuffled,7,Luminal epithelial,0.3565017069850783,ok,10
+10,shuffled,7,Stroma fibroblasts,0.3133967081907588,ok,10
+10,shuffled,7,Endothelial subset,0.029567847285421278,ok,10
+10,shuffled,7,Mesenchymal progenitor,0.23024038093144272,ok,10
+10,shuffled,7,Stroma fibroblast subset,0.31246398034608347,ok,10
+10,shuffled,7,Basal/myoepithelial,0.05661160416879707,ok,10
+10,shuffled,7,Immune CTL,0.2104460881535195,ok,10
+10,shuffled,7,Other epithelial,0.060064030811111,ok,10
+10,shuffled,7,Mean across signatures,0.18245666460083423,ok,10
+10,shuffled,8,Smooth muscle,0.12875650092135582,ok,10
+10,shuffled,8,Endothelial,0.12444441097475145,ok,10
+10,shuffled,8,Luminal epithelial,0.36536733785517816,ok,10
+10,shuffled,8,Stroma fibroblasts,0.31857340898045894,ok,10
+10,shuffled,8,Endothelial subset,0.0319455904155046,ok,10
+10,shuffled,8,Mesenchymal progenitor,0.24717624781908953,ok,10
+10,shuffled,8,Stroma fibroblast subset,0.3237490630340757,ok,10
+10,shuffled,8,Basal/myoepithelial,0.04804631795938119,ok,10
+10,shuffled,8,Immune CTL,0.2012673451304121,ok,10
+10,shuffled,8,Other epithelial,0.0691088582554703,ok,10
+10,shuffled,8,Mean across signatures,0.1858435081345678,ok,10
+10,shuffled,9,Smooth muscle,0.1293426049459816,ok,10
+10,shuffled,9,Endothelial,0.11661597661263279,ok,10
+10,shuffled,9,Luminal epithelial,0.3668278260292275,ok,10
+10,shuffled,9,Stroma fibroblasts,0.310583941455028,ok,10
+10,shuffled,9,Endothelial subset,0.03391659087659027,ok,10
+10,shuffled,9,Mesenchymal progenitor,0.2522985118563119,ok,10
+10,shuffled,9,Stroma fibroblast subset,0.30710681063411194,ok,10
+10,shuffled,9,Basal/myoepithelial,0.04644478611108016,ok,10
+10,shuffled,9,Immune CTL,0.2102755991413685,ok,10
+10,shuffled,9,Other epithelial,0.06185638594373821,ok,10
+10,shuffled,9,Mean across signatures,0.1835269033606071,ok,10
+10,shuffled,10,Smooth muscle,0.11810535710061754,ok,10
+10,shuffled,10,Endothelial,0.12136195286773854,ok,10
+10,shuffled,10,Luminal epithelial,0.3686241536134347,ok,10
+10,shuffled,10,Stroma fibroblasts,0.3209892222358032,ok,10
+10,shuffled,10,Endothelial subset,0.02782209507401201,ok,10
+10,shuffled,10,Mesenchymal progenitor,0.26252994840222144,ok,10
+10,shuffled,10,Stroma fibroblast subset,0.3216236099164679,ok,10
+10,shuffled,10,Basal/myoepithelial,0.05026353136033601,ok,10
+10,shuffled,10,Immune CTL,0.2072279979518492,ok,10
+10,shuffled,10,Other epithelial,0.06519508472138336,ok,10
+10,shuffled,10,Mean across signatures,0.18637429532438637,ok,10
+10,shuffled,11,Smooth muscle,0.13617033510069987,ok,10
+10,shuffled,11,Endothelial,0.13302562232660042,ok,10
+10,shuffled,11,Luminal epithelial,0.40460455407241436,ok,10
+10,shuffled,11,Stroma fibroblasts,0.3236449796504658,ok,10
+10,shuffled,11,Endothelial subset,0.03379625309501677,ok,10
+10,shuffled,11,Mesenchymal progenitor,0.2543743249046876,ok,10
+10,shuffled,11,Stroma fibroblast subset,0.32486738764242695,ok,10
+10,shuffled,11,Basal/myoepithelial,0.05087661565022017,ok,10
+10,shuffled,11,Immune CTL,0.22434379979815522,ok,10
+10,shuffled,11,Other epithelial,0.070450364577195,ok,10
+10,shuffled,11,Mean across signatures,0.19561542368178822,ok,10
+10,shuffled,12,Smooth muscle,0.12878603597742055,ok,10
+10,shuffled,12,Endothelial,0.12754308149247884,ok,10
+10,shuffled,12,Luminal epithelial,0.34484838799746653,ok,10
+10,shuffled,12,Stroma fibroblasts,0.3129234242653708,ok,10
+10,shuffled,12,Endothelial subset,0.031565539883770866,ok,10
+10,shuffled,12,Mesenchymal progenitor,0.2554620735253066,ok,10
+10,shuffled,12,Stroma fibroblast subset,0.31538211989123266,ok,10
+10,shuffled,12,Basal/myoepithelial,0.050423828295584006,ok,10
+10,shuffled,12,Immune CTL,0.2236400961208136,ok,10
+10,shuffled,12,Other epithelial,0.059282030612082925,ok,10
+10,shuffled,12,Mean across signatures,0.18498566180615275,ok,10
+10,shuffled,13,Smooth muscle,0.12858585316566673,ok,10
+10,shuffled,13,Endothelial,0.12736490130743072,ok,10
+10,shuffled,13,Luminal epithelial,0.3606050299485606,ok,10
+10,shuffled,13,Stroma fibroblasts,0.30906957041525485,ok,10
+10,shuffled,13,Endothelial subset,0.03531214245492942,ok,10
+10,shuffled,13,Mesenchymal progenitor,0.2497088053972012,ok,10
+10,shuffled,13,Stroma fibroblast subset,0.3088838634309208,ok,10
+10,shuffled,13,Basal/myoepithelial,0.04935643232194309,ok,10
+10,shuffled,13,Immune CTL,0.20324693741515254,ok,10
+10,shuffled,13,Other epithelial,0.0625744950284377,ok,10
+10,shuffled,13,Mean across signatures,0.18347080308854974,ok,10
+10,shuffled,14,Smooth muscle,0.1279091618362852,ok,10
+10,shuffled,14,Endothelial,0.12912909556132868,ok,10
+10,shuffled,14,Luminal epithelial,0.37322665058106763,ok,10
+10,shuffled,14,Stroma fibroblasts,0.3167952629641473,ok,10
+10,shuffled,14,Endothelial subset,0.037992223869756425,ok,10
+10,shuffled,14,Mesenchymal progenitor,0.24915585486401481,ok,10
+10,shuffled,14,Stroma fibroblast subset,0.31480648029910396,ok,10
+10,shuffled,14,Basal/myoepithelial,0.04536461557520377,ok,10
+10,shuffled,14,Immune CTL,0.20883233407594204,ok,10
+10,shuffled,14,Other epithelial,0.0732604277181842,ok,10
+10,shuffled,14,Mean across signatures,0.18764721073450344,ok,10
+10,shuffled,15,Smooth muscle,0.12316483745244311,ok,10
+10,shuffled,15,Endothelial,0.11515169441188677,ok,10
+10,shuffled,15,Luminal epithelial,0.35799269169129877,ok,10
+10,shuffled,15,Stroma fibroblasts,0.30335936721103085,ok,10
+10,shuffled,15,Endothelial subset,0.03075823539371647,ok,10
+10,shuffled,15,Mesenchymal progenitor,0.2475345519888471,ok,10
+10,shuffled,15,Stroma fibroblast subset,0.3019607704861992,ok,10
+10,shuffled,15,Basal/myoepithelial,0.050333538538059,ok,10
+10,shuffled,15,Immune CTL,0.2050547725375208,ok,10
+10,shuffled,15,Other epithelial,0.06342409850037034,ok,10
+10,shuffled,15,Mean across signatures,0.17987345582113723,ok,10
+10,shuffled,16,Smooth muscle,0.12769302739843102,ok,10
+10,shuffled,16,Endothelial,0.1257454139826677,ok,10
+10,shuffled,16,Luminal epithelial,0.3498860247479244,ok,10
+10,shuffled,16,Stroma fibroblasts,0.3082012120216955,ok,10
+10,shuffled,16,Endothelial subset,0.032341303797913334,ok,10
+10,shuffled,16,Mesenchymal progenitor,0.2519381710176002,ok,10
+10,shuffled,16,Stroma fibroblast subset,0.312589777315887,ok,10
+10,shuffled,16,Basal/myoepithelial,0.055395118424863554,ok,10
+10,shuffled,16,Immune CTL,0.20647296817514005,ok,10
+10,shuffled,16,Other epithelial,0.062500587390662,ok,10
+10,shuffled,16,Mean across signatures,0.18327636042727846,ok,10
+10,shuffled,17,Smooth muscle,0.13037661980888504,ok,10
+10,shuffled,17,Endothelial,0.1285629859521613,ok,10
+10,shuffled,17,Luminal epithelial,0.3790438648754879,ok,10
+10,shuffled,17,Stroma fibroblasts,0.31412574675010574,ok,10
+10,shuffled,17,Endothelial subset,0.034272162869672385,ok,10
+10,shuffled,17,Mesenchymal progenitor,0.23923964131650244,ok,10
+10,shuffled,17,Stroma fibroblast subset,0.3216865138029632,ok,10
+10,shuffled,17,Basal/myoepithelial,0.04396454899297075,ok,10
+10,shuffled,17,Immune CTL,0.20290466301730126,ok,10
+10,shuffled,17,Other epithelial,0.06852338557549897,ok,10
+10,shuffled,17,Mean across signatures,0.18627001329615492,ok,10
+10,shuffled,18,Smooth muscle,0.12898182483647924,ok,10
+10,shuffled,18,Endothelial,0.1250057053782897,ok,10
+10,shuffled,18,Luminal epithelial,0.3705274394957765,ok,10
+10,shuffled,18,Stroma fibroblasts,0.3170181012773068,ok,10
+10,shuffled,18,Endothelial subset,0.030763923404978355,ok,10
+10,shuffled,18,Mesenchymal progenitor,0.24586280169275088,ok,10
+10,shuffled,18,Stroma fibroblast subset,0.3191212922946409,ok,10
+10,shuffled,18,Basal/myoepithelial,0.05151395206935805,ok,10
+10,shuffled,18,Immune CTL,0.21337866027875263,ok,10
+10,shuffled,18,Other epithelial,0.06675885414165161,ok,10
+10,shuffled,18,Mean across signatures,0.18689325548699848,ok,10
+10,shuffled,19,Smooth muscle,0.12735456696908998,ok,10
+10,shuffled,19,Endothelial,0.1299701237667964,ok,10
+10,shuffled,19,Luminal epithelial,0.3714265601046688,ok,10
+10,shuffled,19,Stroma fibroblasts,0.30388879283696413,ok,10
+10,shuffled,19,Endothelial subset,0.03543969198201602,ok,10
+10,shuffled,19,Mesenchymal progenitor,0.2528067958282664,ok,10
+10,shuffled,19,Stroma fibroblast subset,0.3042750564813578,ok,10
+10,shuffled,19,Basal/myoepithelial,0.05006839619942782,ok,10
+10,shuffled,19,Immune CTL,0.2044459008729299,ok,10
+10,shuffled,19,Other epithelial,0.06713741196214096,ok,10
+10,shuffled,19,Mean across signatures,0.18468132970036583,ok,10
+10,shuffled,20,Smooth muscle,0.12814818910856973,ok,10
+10,shuffled,20,Endothelial,0.12133681774242355,ok,10
+10,shuffled,20,Luminal epithelial,0.3448214335624241,ok,10
+10,shuffled,20,Stroma fibroblasts,0.3119537125295131,ok,10
+10,shuffled,20,Endothelial subset,0.032579885091788774,ok,10
+10,shuffled,20,Mesenchymal progenitor,0.24436035227238817,ok,10
+10,shuffled,20,Stroma fibroblast subset,0.3088793187699924,ok,10
+10,shuffled,20,Basal/myoepithelial,0.054251208627417724,ok,10
+10,shuffled,20,Immune CTL,0.2076512836598725,ok,10
+10,shuffled,20,Other epithelial,0.061478509129068715,ok,10
+10,shuffled,20,Mean across signatures,0.18154607104934586,ok,10
+10,shuffled,21,Smooth muscle,0.12725282196175436,ok,10
+10,shuffled,21,Endothelial,0.12520290364279796,ok,10
+10,shuffled,21,Luminal epithelial,0.3661687090610266,ok,10
+10,shuffled,21,Stroma fibroblasts,0.31547776514670434,ok,10
+10,shuffled,21,Endothelial subset,0.03398581162900671,ok,10
+10,shuffled,21,Mesenchymal progenitor,0.260526123136677,ok,10
+10,shuffled,21,Stroma fibroblast subset,0.31604322829679266,ok,10
+10,shuffled,21,Basal/myoepithelial,0.05064421112006268,ok,10
+10,shuffled,21,Immune CTL,0.21648911486280764,ok,10
+10,shuffled,21,Other epithelial,0.06721197629994957,ok,10
+10,shuffled,21,Mean across signatures,0.18790026651575795,ok,10
+10,shuffled,22,Smooth muscle,0.12925948446168822,ok,10
+10,shuffled,22,Endothelial,0.11833386618923913,ok,10
+10,shuffled,22,Luminal epithelial,0.35881183213132595,ok,10
+10,shuffled,22,Stroma fibroblasts,0.30961034363488127,ok,10
+10,shuffled,22,Endothelial subset,0.03376137339765428,ok,10
+10,shuffled,22,Mesenchymal progenitor,0.24186445181415228,ok,10
+10,shuffled,22,Stroma fibroblast subset,0.3079414633117227,ok,10
+10,shuffled,22,Basal/myoepithelial,0.050961329936987765,ok,10
+10,shuffled,22,Immune CTL,0.21446604599016283,ok,10
+10,shuffled,22,Other epithelial,0.06726792216403077,ok,10
+10,shuffled,22,Mean across signatures,0.18322781130318452,ok,10
+10,shuffled,23,Smooth muscle,0.13142674024660306,ok,10
+10,shuffled,23,Endothelial,0.12209286249929818,ok,10
+10,shuffled,23,Luminal epithelial,0.3613999588691402,ok,10
+10,shuffled,23,Stroma fibroblasts,0.3107601120037454,ok,10
+10,shuffled,23,Endothelial subset,0.030817650209995162,ok,10
+10,shuffled,23,Mesenchymal progenitor,0.25159871467966965,ok,10
+10,shuffled,23,Stroma fibroblast subset,0.31139505290002223,ok,10
+10,shuffled,23,Basal/myoepithelial,0.05244117451458896,ok,10
+10,shuffled,23,Immune CTL,0.2166122025676014,ok,10
+10,shuffled,23,Other epithelial,0.0614666324161256,ok,10
+10,shuffled,23,Mean across signatures,0.185001110090679,ok,10
+10,shuffled,24,Smooth muscle,0.12761157116938593,ok,10
+10,shuffled,24,Endothelial,0.1289895027065623,ok,10
+10,shuffled,24,Luminal epithelial,0.3583796084873513,ok,10
+10,shuffled,24,Stroma fibroblasts,0.32441246056945927,ok,10
+10,shuffled,24,Endothelial subset,0.032759162118332075,ok,10
+10,shuffled,24,Mesenchymal progenitor,0.26204493407416696,ok,10
+10,shuffled,24,Stroma fibroblast subset,0.31917904525363805,ok,10
+10,shuffled,24,Basal/myoepithelial,0.05011878024430638,ok,10
+10,shuffled,24,Immune CTL,0.20701375490113316,ok,10
+10,shuffled,24,Other epithelial,0.06043349482238647,ok,10
+10,shuffled,24,Mean across signatures,0.1870942314346722,ok,10
+10,shuffled,25,Smooth muscle,0.1292159142599254,ok,10
+10,shuffled,25,Endothelial,0.12401955909958695,ok,10
+10,shuffled,25,Luminal epithelial,0.3588175840278035,ok,10
+10,shuffled,25,Stroma fibroblasts,0.3135041920975875,ok,10
+10,shuffled,25,Endothelial subset,0.03605996384836052,ok,10
+10,shuffled,25,Mesenchymal progenitor,0.25486506382809726,ok,10
+10,shuffled,25,Stroma fibroblast subset,0.31168645253910565,ok,10
+10,shuffled,25,Basal/myoepithelial,0.05237158106015416,ok,10
+10,shuffled,25,Immune CTL,0.21391129032813683,ok,10
+10,shuffled,25,Other epithelial,0.06480148460281854,ok,10
+10,shuffled,25,Mean across signatures,0.18592530856915762,ok,10
+10,shuffled,26,Smooth muscle,0.12821636359985922,ok,10
+10,shuffled,26,Endothelial,0.11908646916410359,ok,10
+10,shuffled,26,Luminal epithelial,0.40495243691944305,ok,10
+10,shuffled,26,Stroma fibroblasts,0.30997763531577305,ok,10
+10,shuffled,26,Endothelial subset,0.03322657612693658,ok,10
+10,shuffled,26,Mesenchymal progenitor,0.2514037262282508,ok,10
+10,shuffled,26,Stroma fibroblast subset,0.3137490908731262,ok,10
+10,shuffled,26,Basal/myoepithelial,0.049596930847107035,ok,10
+10,shuffled,26,Immune CTL,0.2193683773438806,ok,10
+10,shuffled,26,Other epithelial,0.06707512257983606,ok,10
+10,shuffled,26,Mean across signatures,0.18966527289983162,ok,10
+10,shuffled,27,Smooth muscle,0.13522034527267268,ok,10
+10,shuffled,27,Endothelial,0.12287652407558003,ok,10
+10,shuffled,27,Luminal epithelial,0.3644402794155194,ok,10
+10,shuffled,27,Stroma fibroblasts,0.3364181530336787,ok,10
+10,shuffled,27,Endothelial subset,0.03445137204127091,ok,10
+10,shuffled,27,Mesenchymal progenitor,0.25867534141573145,ok,10
+10,shuffled,27,Stroma fibroblast subset,0.3323744050427968,ok,10
+10,shuffled,27,Basal/myoepithelial,0.047393927889987975,ok,10
+10,shuffled,27,Immune CTL,0.20332845687668588,ok,10
+10,shuffled,27,Other epithelial,0.06820579139139138,ok,10
+10,shuffled,27,Mean across signatures,0.19033845964553153,ok,10
+10,shuffled,28,Smooth muscle,0.13842642105833314,ok,10
+10,shuffled,28,Endothelial,0.124961285662195,ok,10
+10,shuffled,28,Luminal epithelial,0.3646647537825054,ok,10
+10,shuffled,28,Stroma fibroblasts,0.328422451048364,ok,10
+10,shuffled,28,Endothelial subset,0.030761505505440767,ok,10
+10,shuffled,28,Mesenchymal progenitor,0.2458759809822344,ok,10
+10,shuffled,28,Stroma fibroblast subset,0.32971909044812076,ok,10
+10,shuffled,28,Basal/myoepithelial,0.053124783780713614,ok,10
+10,shuffled,28,Immune CTL,0.21332735244699386,ok,10
+10,shuffled,28,Other epithelial,0.06299537221803964,ok,10
+10,shuffled,28,Mean across signatures,0.18922789969329407,ok,10
+10,shuffled,29,Smooth muscle,0.12802100744918876,ok,10
+10,shuffled,29,Endothelial,0.12706291474775766,ok,10
+10,shuffled,29,Luminal epithelial,0.39346796553257257,ok,10
+10,shuffled,29,Stroma fibroblasts,0.2953157734523768,ok,10
+10,shuffled,29,Endothelial subset,0.028378454625020644,ok,10
+10,shuffled,29,Mesenchymal progenitor,0.23341302938263908,ok,10
+10,shuffled,29,Stroma fibroblast subset,0.30161410007293177,ok,10
+10,shuffled,29,Basal/myoepithelial,0.04857947072929236,ok,10
+10,shuffled,29,Immune CTL,0.21100788714539576,ok,10
+10,shuffled,29,Other epithelial,0.057184491599013176,ok,10
+10,shuffled,29,Mean across signatures,0.18240450947361886,ok,10
+10,shuffled,30,Smooth muscle,0.12044099818220799,ok,10
+10,shuffled,30,Endothelial,0.12580388901339357,ok,10
+10,shuffled,30,Luminal epithelial,0.37495182544528805,ok,10
+10,shuffled,30,Stroma fibroblasts,0.31729006105630075,ok,10
+10,shuffled,30,Endothelial subset,0.03097849623324289,ok,10
+10,shuffled,30,Mesenchymal progenitor,0.2640906515531485,ok,10
+10,shuffled,30,Stroma fibroblast subset,0.32269866301261185,ok,10
+10,shuffled,30,Basal/myoepithelial,0.04942324949440391,ok,10
+10,shuffled,30,Immune CTL,0.2259918379129222,ok,10
+10,shuffled,30,Other epithelial,0.0617731414371715,ok,10
+10,shuffled,30,Mean across signatures,0.1893442813340691,ok,10

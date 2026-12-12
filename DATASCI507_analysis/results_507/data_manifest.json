@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "filtered_feature_bc_matrix.h5": {
+      "url": "https://cf.10xgenomics.com/samples/spatial-exp/1.3.0/Visium_Human_Breast_Cancer/Visium_Human_Breast_Cancer_filtered_feature_bc_matrix.h5",
+      "sha256": "88d30a1dc5bcc52037eff40941958338ac5b4f72b952fca37e644921daf75e32",
+      "action": "reused"
+    },
+    "spatial.tar.gz": {
+      "url": "https://cf.10xgenomics.com/samples/spatial-exp/1.3.0/Visium_Human_Breast_Cancer/Visium_Human_Breast_Cancer_spatial.tar.gz",
+      "sha256": "d455303550dc4a14b0ed7798228368756b67054a509a5f92bab4c5021ed7fb89",
+      "action": "reused"
+    },
+    "resnet18.pth": {
+      "url": "https://huggingface.co/timm/resnet18.a1_in1k/resolve/main/pytorch_model.bin",
+      "sha256": "1d92fca7bc19313523ad23dff7f89800791baa592f40366537a829bd436e5e14",
+      "action": "reused"
+    }
+  },
+  "spatial": {
+    "tissue_positions_list.csv": {
+      "sha256": "5af8055cc8a7093e3d26eb00c9477c3982e61245a68f603ecb0763e1147dac62",
+      "action": "reused"
+    },
+    "scalefactors_json.json": {
+      "sha256": "37e950f33bb5458a03337f1bc30bbeb487fc95a17d181cf6dcc0781c2172941a",
+      "action": "reused"
+    },
+    "tissue_hires_image.png": {
+      "sha256": "f71ec662fac77b2af6970141195a5d4b7e2985d793bd3e6da71ce384e30663db",
+      "action": "reused"
+    }
+  }
+}

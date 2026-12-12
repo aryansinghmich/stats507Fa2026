@@ -1,0 +1,7 @@
+{
+  "k": 8,
+  "spots": 4898,
+  "overlap_matched_spots": 2869,
+  "overlap_matched_agreement": 0.5857492854226215,
+  "adjusted_rand_index": 0.48588346955696543
+}

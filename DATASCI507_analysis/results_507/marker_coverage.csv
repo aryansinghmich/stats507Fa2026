@@ -1,0 +1,11 @@
+signature,panel_size,used,missing_or_undetected,constant
+Smooth muscle,5,5,,
+Endothelial,5,5,,
+Luminal epithelial,4,4,,
+Stroma fibroblasts,7,7,,
+Endothelial subset,4,4,,
+Mesenchymal progenitor,9,9,,
+Stroma fibroblast subset,5,5,,
+Basal/myoepithelial,5,5,,
+Immune CTL,8,8,,
+Other epithelial,6,6,,
